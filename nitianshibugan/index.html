@@ -1,0 +1,1125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逆天_逆天品牌_逆天生活方式</title>
+<meta name="description" content="逆天品牌官方网站，聚焦逆天生活方式与逆天精神，呈现逆天产品、逆天人物、逆天事件与逆天资讯，记录每一个不甘平庸的逆天瞬间。">
+<meta name="keywords" content="逆天,逆天品牌,逆天生活方式,逆天精神">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff5a36;
+  --brand-deep:#d83c1a;
+  --brand-soft:#ffe8e1;
+  --ink:#0f1b2d;
+  --ink-2:#2b3a4f;
+  --muted:#67788c;
+  --line:#dfe5ec;
+  --paper:#ffffff;
+  --bg:#f4f6f9;
+  --accent:#1fa8a0;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(15,27,45,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--max));margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.7rem;font-weight:900;letter-spacing:.06em;line-height:1;
+  color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  box-shadow:0 0 0 4px var(--brand-soft);
+  animation:pulse 2.6s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px var(--brand-soft)}50%{box-shadow:0 0 0 9px rgba(255,90,54,.12)}}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:12px;padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+.nav{display:flex;gap:.25rem;align-items:center;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--ink);color:#fff}
+.search-box{position:relative;margin-left:.5rem}
+.search-box input[type=search]{
+  width:12rem;max-width:52vw;padding:.5rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-tip{
+  position:absolute;top:calc(100% + .4rem);left:0;right:0;background:#fff;
+  border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);
+  font-size:.85rem;color:var(--muted);padding:.5rem .7rem;display:none;
+}
+.search-tip.show{display:block}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#0f1b2d 0%,#1b2f4a 48%,#3a2438 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 82% 8%,rgba(255,90,54,.34),transparent 60%),
+             radial-gradient(700px 380px at 6% 90%,rgba(31,168,160,.28),transparent 62%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.3rem);line-height:1.2;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 .hl{
+  background:linear-gradient(90deg,var(--brand),#ff9a6b);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:1.05rem;color:#d7e0ec;max-width:34rem;margin:0 0 1.6rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+  color:#ffb59f;border:1px solid rgba(255,181,159,.4);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(255,90,54,.35)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(15,27,45,.78);
+  border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:12px;
+  padding:.55rem .85rem;font-size:.85rem;backdrop-filter:blur(6px);
+}
+
+/* marquee strip */
+.strip{background:var(--ink);color:#c9d5e4;padding:.75rem 0;font-size:.9rem;letter-spacing:.06em;overflow:hidden}
+.strip .marquee{display:flex;gap:2.5rem;white-space:nowrap;animation:slide 26s linear infinite;width:max-content}
+.strip .marquee span{display:inline-flex;align-items:center;gap:.6rem}
+.strip .marquee span::before{content:"◆";color:var(--brand);font-size:.7rem}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:0;line-height:1.3}
+.section-head .desc{color:var(--muted);max-width:38rem;margin:.4rem 0 0;font-size:.98rem}
+.tagline{color:var(--brand-deep);font-weight:700;font-size:.85rem;letter-spacing:.16em;margin:0 0 .45rem}
+
+/* stats */
+.stats{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.8rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;transform:translateY(-2.2rem);margin-bottom:-.6rem}
+.stat{text-align:center;padding:.4rem}
+.stat .num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:var(--ink);letter-spacing:.02em}
+.stat .num em{font-style:normal;color:var(--brand);font-size:.7em}
+.stat .label{color:var(--muted);font-size:.9rem;margin-top:.15rem}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 18px rgba(15,27,45,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(15,27,45,.12);border-color:#f0c8bd}
+.card-media{position:relative;overflow:hidden;background:#e9eef4}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(15,27,45,.82);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.card-foot{margin-top:auto;padding-top:.8rem;display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .68rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* topics */
+.topics{background:var(--paper)}
+.topic-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.topic{
+  border:1px solid var(--line);border-radius:14px;padding:1.15rem;
+  background:linear-gradient(180deg,#fff,#fbfcfe);transition:.22s;
+}
+.topic:hover{border-color:var(--brand);box-shadow:0 10px 26px rgba(255,90,54,.12);transform:translateY(-4px)}
+.topic .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:900;font-size:1.05rem;margin-bottom:.7rem;
+}
+.topic h3{margin:0 0 .35rem;font-size:1.02rem}
+.topic p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* filter + articles */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+.empty-tip{display:none;color:var(--muted);padding:1rem;border:1px dashed var(--line);border-radius:12px;text-align:center}
+.empty-tip.show{display:block}
+
+/* quotes / timeline */
+.dark-section{background:linear-gradient(135deg,#0f1b2d,#1b2f4a);color:#e7eef7}
+.dark-section .section-head h2{color:#fff}
+.dark-section .desc,.dark-section .tagline{color:#9fb3c9}
+.dark-section .tagline{color:#ff9a6b}
+.timeline{display:grid;gap:1.1rem}
+.tl-item{
+  display:grid;grid-template-columns:5.5rem 1fr;gap:1.1rem;align-items:start;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+  border-radius:14px;padding:1.05rem 1.15rem;transition:.22s;
+}
+.tl-item:hover{background:rgba(255,255,255,.1);border-color:rgba(255,154,107,.5)}
+.tl-year{font-weight:900;color:#ff9a6b;font-size:1.1rem;letter-spacing:.02em}
+.tl-item h3{margin:0 0 .3rem;font-size:1.03rem;color:#fff}
+.tl-item p{margin:0;color:#b7c6d8;font-size:.93rem}
+
+/* voices */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.voice{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 6px 18px rgba(15,27,45,.05);transition:.22s;
+}
+.voice:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,27,45,.11)}
+.voice-top{display:flex;align-items:center;gap:.8rem;margin-bottom:.8rem}
+.avatar{
+  width:2.9rem;height:2.9rem;border-radius:50%;object-fit:cover;border:2px solid var(--brand-soft);
+}
+.voice-top strong{display:block;font-size:.98rem}
+.voice-top small{color:var(--muted);font-size:.82rem}
+.voice p{margin:0 0 .9rem;font-size:.94rem;color:var(--ink-2)}
+.voice .actions{display:flex;gap:.5rem;align-items:center;font-size:.84rem;color:var(--muted)}
+.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.26rem .66rem;font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.fav-btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+details.faq{
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.15rem;transition:.2s;
+}
+details.faq[open]{border-color:var(--brand);box-shadow:0 10px 26px rgba(255,90,54,.1)}
+details.faq summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-size:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand-deep);font-size:1.15rem;font-weight:900;transition:transform .2s}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.8rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#ff7a4d 55%,#ffab73 100%);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.8rem;align-items:center;box-shadow:0 24px 54px rgba(255,90,54,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.4rem,2.4vw,1.85rem);line-height:1.35}
+.cta p{margin:0 0 1.2rem;color:#fff4ee;font-size:.98rem;max-width:34rem}
+.cta .btn-white{background:#fff;color:var(--brand-deep)}
+.cta .btn-white:hover{background:#fff6f2}
+.cta .btn-outline{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta-panel{background:rgba(15,27,45,.2);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:1.2rem}
+.cta-panel ul{margin:.6rem 0 0;padding-left:1.1rem;color:#fff;font-size:.92rem;line-height:1.9}
+
+/* footer */
+.site-footer{background:var(--ink);color:#9fb3c9;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;line-height:1.85}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2}
+.site-footer a{color:#c3d2e2}
+.site-footer a:hover{color:#ff9a6b;text-decoration:none}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.85rem}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,27,45,.62);display:none;place-items:center;padding:1rem;z-index:95;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:34rem;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{margin:0 0 .8rem;color:var(--muted);font-size:.94rem}
+.modal label{display:block;font-size:.88rem;color:var(--ink-2);font-weight:600;margin:.7rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfcfe;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:980px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .stats{grid-template-columns:repeat(2,1fr);transform:translateY(-1.4rem)}
+  .grid-3,.voice-grid{grid-template-columns:repeat(2,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    margin:.6rem 0 0;padding:.5rem;border:1px solid var(--line);border-radius:14px;background:#fff;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .search-box{margin:.5rem 0 0;width:100%}
+  .search-box input[type=search]{width:100%;max-width:none}
+  .grid-3,.grid-2,.voice-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1.2rem;gap:.8rem}
+  .tl-item{grid-template-columns:1fr;gap:.4rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  .cta{padding:1.6rem}
+}
+@media (max-width:520px){
+  .topic-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="逆天品牌首页"><span class="dot"></span>逆天</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#spirit">逆天精神</a>
+      <a href="#products">逆天产品</a>
+      <a href="#stories">逆天故事</a>
+      <a href="#voices">逆天声音</a>
+      <a href="#faq">常见问答</a>
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索逆天内容…" aria-label="站内搜索">
+        <div class="search-tip" id="searchTip">输入关键词，例如“产品”“故事”“人物”</div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">逆天 · 2026 品牌季</span>
+        <h1 id="heroTitle">逆天，是<span class="hl">不甘平庸</span>的那一下较劲</h1>
+        <p class="lead">逆天品牌相信，每一次小小的不服，都值得被认真对待。我们把逆天做成一种可被触摸的生活方式：从日常器物到自我表达，从街头灵感到长期主义，记录那些逆天而行的时刻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">探索逆天产品</a>
+          <a class="btn btn-ghost" href="#stories">阅读逆天故事</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80" alt="逆天品牌主视觉：夜色中向前的城市街道，象征逆天而行" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">逆天品牌 · 城市夜行系列</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="marquee">
+      <span>逆天精神 · 长期主义</span><span>逆天产品 · 打磨细节</span><span>逆天人物 · 真实故事</span><span>逆天生活 · 日常仪式</span><span>逆天资讯 · 每周更新</span>
+      <span>逆天精神 · 长期主义</span><span>逆天产品 · 打磨细节</span><span>逆天人物 · 真实故事</span><span>逆天生活 · 日常仪式</span><span>逆天资讯 · 每周更新</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="num" data-count="128">0<em>+</em></div><div class="label">逆天故事收录</div></div>
+      <div class="stat"><div class="num" data-count="36">0<em>款</em></div><div class="label">逆天产品在售</div></div>
+      <div class="stat"><div class="num" data-count="42">0<em>城</em></div><div class="label">逆天社群覆盖</div></div>
+      <div class="stat"><div class="num" data-count="9">0<em>年</em></div><div class="label">逆天品牌持续经营</div></div>
+    </div>
+  </div>
+
+  <!-- SPIRIT -->
+  <section id="spirit" class="topics" aria-labelledby="spiritTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="tagline">逆天精神</p>
+          <h2 id="spiritTitle">逆天，不只是一句口号</h2>
+          <p class="desc">我们把逆天拆成四种可以被执行的日常：不盲从、敢较真、能坚持、愿分享。这四种逆天姿态，决定了我们如何做产品，也决定了我们如何与人相处。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic reveal">
+          <div class="ico">01</div>
+          <h3>不盲从</h3>
+          <p>面对“大家都这样”的答案，逆天选择先问一句为什么。我们为每个产品保留一条不合常规的选项，让选择回到使用者手里。</p>
+        </article>
+        <article class="topic reveal">
+          <div class="ico">02</div>
+          <h3>敢较真</h3>
+          <p>逆天的细节标准高于行业惯例：缝线强度、面料回弹、开合寿命，都用可复现的实验说话，而不是用形容词说话。</p>
+        </article>
+        <article class="topic reveal">
+          <div class="ico">03</div>
+          <h3>能坚持</h3>
+          <p>逆天不是一次性的热血，而是九年时间里反复迭代同一件事。我们保留失败版样，也保留把失败改好的耐心。</p>
+        </article>
+        <article class="topic reveal">
+          <div class="ico">04</div>
+          <h3>愿分享</h3>
+          <p>逆天社群不设门槛。你把经验讲出来，下一个人就少走一段弯路，这就是逆天式互助最朴素的样子。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="tagline">逆天产品</p>
+          <h2 id="prodTitle">把逆天穿在身上，带在包里</h2>
+          <p class="desc">逆天产品线围绕“城市日常”展开，强调耐用、可修复与低存在感的设计。以下为 2026 冬季重点系列，点击筛选查看不同类别。</p>
+        </div>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="逆天产品分类筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="wear" role="tab" aria-selected="false">穿戴</button>
+        <button class="chip" data-cat="bag" role="tab" aria-selected="false">包袋</button>
+        <button class="chip" data-cat="daily" role="tab" aria-selected="false">日常器物</button>
+        <button class="chip" data-cat="limited" role="tab" aria-selected="false">联名限定</button>
+      </div>
+      <div class="grid-3" id="prodGrid">
+        <article class="card reveal" data-cat="wear" data-keywords="逆天外套 城市 夜行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80" alt="逆天城市夜行外套，深色防水面料，适合夜跑通勤" loading="lazy" width="900" height="560">
+            <span class="card-tag">穿戴</span>
+          </div>
+          <div class="card-body">
+            <h3>逆天 · 城市夜行外套</h3>
+            <p>三层复合防水面料，肩部反光压条，可拆内胆。逆天为通勤与夜跑场景反复调校版型，减少束缚感。</p>
+            <div class="card-foot">
+              <span>2026 冬季</span>
+              <button class="like-btn" data-like="186" aria-pressed="false">♡ <span>186</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="bag" data-keywords="逆天通勤包 防水 轻量">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80" alt="逆天通勤双肩包，轻量防水，内置电脑隔层" loading="lazy" width="900" height="560">
+            <span class="card-tag">包袋</span>
+          </div>
+          <div class="card-body">
+            <h3>逆天 · 轻量通勤包</h3>
+            <p>720 克自重，卷口闭合防水设计，17 英寸独立隔层。逆天把背带厚度当作核心指标，久背不压肩。</p>
+            <div class="card-foot">
+              <span>2026 冬季</span>
+              <button class="like-btn" data-like="243" aria-pressed="false">♡ <span>243</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily" data-keywords="逆天随行杯 保温 常温水">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=900&q=80" alt="逆天随行保温杯，磨砂杯身与可拆卸滤网" loading="lazy" width="900" height="560">
+            <span class="card-tag">日常器物</span>
+          </div>
+          <div class="card-body">
+            <h3>逆天 · 随行保温杯</h3>
+            <p>双层真空结构，六小时保温，杯盖可完全拆洗。逆天坚持无涂层内胆，减少长期使用中的异味残留。</p>
+            <div class="card-foot">
+              <span>日常系列</span>
+              <button class="like-btn" data-like="132" aria-pressed="false">♡ <span>132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="limited" data-keywords="逆天联名 工装夹克 限定">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?auto=format&fit=crop&w=900&q=80" alt="逆天联名工装夹克，做旧洗水与多口袋设计" loading="lazy" width="900" height="560">
+            <span class="card-tag">联名限定</span>
+          </div>
+          <div class="card-body">
+            <h3>逆天 × 工坊 联名夹克</h3>
+            <p>小批量水洗与手工补强，每件附独立编号。逆天与城市工坊共同完成，保留布面自然的色差与纹理。</p>
+            <div class="card-foot">
+              <span>限量 300 件</span>
+              <button class="like-btn" data-like="308" aria-pressed="false">♡ <span>308</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily" data-keywords="逆天笔记本 手账 可换芯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=80" alt="逆天可换芯笔记本，摊开在木桌上的书写场景" loading="lazy" width="900" height="560">
+            <span class="card-tag">日常器物</span>
+          </div>
+          <div class="card-body">
+            <h3>逆天 · 可换芯手账</h3>
+            <p>皮质封面可长期使用，内芯可单页替换。逆天希望你把想法留下来，而不是把本子留在抽屉里。</p>
+            <div class="card-foot">
+              <span>日常系列</span>
+              <button class="like-btn" data-like="97" aria-pressed="false">♡ <span>97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="wear" data-keywords="逆天针织衫 基础款 耐穿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80" alt="逆天基础针织衫，柔和中色调，日常叠穿" loading="lazy" width="900" height="560">
+            <span class="card-tag">穿戴</span>
+          </div>
+          <div class="card-body">
+            <h3>逆天 · 基础针织衫</h3>
+            <p>精梳棉混纺，领口与袖口经过反复回弹测试。逆天用它替代一次性快消单品，降低日常选择的成本。</p>
+            <div class="card-foot">
+              <span>2026 冬季</span>
+              <button class="like-btn" data-like="154" aria-pressed="false">♡ <span>154</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的逆天产品，试试其他分类。</p>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" class="dark-section" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="tagline">逆天故事</p>
+          <h2 id="storyTitle">九年逆天，一条被反复改写的路径</h2>
+          <p class="desc">逆天品牌从一间小工作室开始，到今天的城市社群。时间线里没有奇迹，只有一次次把“还行”改成“再来一次”。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <div class="tl-year">2017</div>
+          <div>
+            <h3>逆天的第一版</h3>
+            <p>三人团队在一间不到二十平方米的工作室里做出第一批逆天托特包，只做了四十个，全部送给愿意帮忙测试的朋友。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-year">2019</div>
+          <div>
+            <h3>把失败留下来</h3>
+            <p>逆天第一次把报废的版样挂上墙。这件看似“不体面”的事，后来成了每个新同事入职必看的一面墙。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-year">2021</div>
+          <div>
+            <h3>逆天社群成立</h3>
+            <p>第一批逆天用户自发组织城市夜行路线，从十二人发展到覆盖四十二座城市的固定活动。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-year">2023</div>
+          <div>
+            <h3>可修复计划</h3>
+            <p>逆天推出长期维修服务，所有穿戴类产品可寄回修补。我们更希望一件东西被穿旧，而不是被丢弃。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-year">2026</div>
+          <div>
+            <h3>逆天冬季系列</h3>
+            <p>夜行外套、轻量通勤包与联名夹克同步上线，首轮测试由一百二十位逆天社群成员完成。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="tagline">逆天声音</p>
+          <h2 id="voiceTitle">他们如何理解逆天</h2>
+          <p class="desc">逆天不是品牌替使用者定义的态度，而是使用者反过来讲给品牌听的经验。以下为社群成员的公开分享。</p>
+        </div>
+      </div>
+      <div class="voice-grid">
+        <article class="voice reveal">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="逆天社群成员林悦的头像" loading="lazy" width="200" height="200">
+            <div><strong>林悦</strong><small>夜跑社群发起人</small></div>
+          </div>
+          <p>“第一次穿逆天夜行外套跑完十公里，回来发现肩部反光条真的有用。逆天这类细节，是跑过夜路的人才想得到的。”</p>
+          <div class="actions">
+            <span>阅读 2.3k</span>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="voice reveal">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="逆天社群成员陈牧的头像" loading="lazy" width="200" height="200">
+            <div><strong>陈牧</strong><small>独立设计师</small></div>
+          </div>
+          <p>“我愿意用逆天的可换芯手账，是因为它承认人会写错。能换芯，就意味着不必从头再来，这一点很逆天。”</p>
+          <div class="actions">
+            <span>阅读 1.7k</span>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="voice reveal">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="逆天社群成员周然然的头像" loading="lazy" width="200" height="200">
+            <div><strong>周然然</strong><small>产品修复志愿者</small></div>
+          </div>
+          <p>“逆天的可修复计划不是噱头。我寄回一只旧包，拿回来的时候缝线比新的时候更结实，那一刻我理解了逆天。”</p>
+          <div class="actions">
+            <span>阅读 1.1k</span>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="tagline">常见问答</p>
+          <h2 id="faqTitle">关于逆天，你可能想问</h2>
+          <p class="desc">这里汇总了逆天品牌、逆天产品与逆天社群最常被问到的十个问题，点击即可展开。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>逆天品牌的名字想表达什么？</summary>
+          <p>逆天不代表对抗一切，而是拒绝在未经思考时接受“本来就该这样”。我们把这种较劲落到产品与人上：先问为什么，再做选择。</p>
+        </details>
+        <details class="faq">
+          <summary>逆天产品为什么强调可修复？</summary>
+          <p>因为耐用是逆天最直接的态度。穿戴类产品提供长期维修服务，费用按工时与材料计算，不设隐藏门槛，让修复成为常态选择。</p>
+        </details>
+        <details class="faq">
+          <summary>我是新用户，应该从哪一件逆天产品开始？</summary>
+          <p>如果只是通勤，轻量通勤包或随行保温杯最合适；如果你常在城市夜间活动，城市夜行外套更贴合你的使用场景。</p>
+        </details>
+        <details class="faq">
+          <summary>逆天社群如何加入？</summary>
+          <p>在任一门店或线上留下联系方式即可收到活动通知。逆天社群不收费、不设考核，只要求尊重他人与遵守城市公共规则。</p>
+        </details>
+        <details class="faq">
+          <summary>联名限定款会补货吗？</summary>
+          <p>逆天联名限定通常不补货。我们更愿意把产能留给常规系列，让限定款保持它应有的稀缺与完整。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="ctaTitle">加入逆天，把不服变成日常</h2>
+          <p>订阅逆天月度来信，获取新品预告、社群活动与逆天故事精选。你也可以参与我们的内容共建，把你理解的逆天讲给更多人听。</p>
+          <div class="hero-actions">
+            <button class="btn btn-white" id="openSubmit">投稿我的逆天故事</button>
+            <button class="btn btn-outline" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <strong>逆天月度来信包含</strong>
+          <ul>
+            <li>新品与限定发售预告</li>
+            <li>城市夜行与修复工坊活动</li>
+            <li>逆天故事与人物访谈</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>逆天</h3>
+        <p>逆天品牌以日常器物为载体，长期记录与支持不甘平庸的生活方式。逆天产品强调耐用、可修复与低存在感设计。</p>
+        <p>2026 冬季系列已上线，覆盖穿戴、包袋与日常器物。</p>
+      </div>
+      <div>
+        <h3>关于逆天</h3>
+        <ul>
+          <li><a href="#spirit">逆天精神</a></li>
+          <li><a href="#stories">逆天故事</a></li>
+          <li><a href="#voices">逆天声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品与社群</h3>
+        <ul>
+          <li><a href="#products">逆天产品</a></li>
+          <li><a href="#products">联名限定</a></li>
+          <li><a href="#stories">可修复计划</a></li>
+          <li><a href="#voices">逆天社群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top">服务时间：每日 9:00–21:00</a></li>
+          <li><a href="#top">邮件：hello@nitian.example</a></li>
+          <li><a href="#" id="reportLink">内容举报</a></li>
+          <li><a href="#top">© 2026 逆天品牌</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>逆天品牌 · 逆天生活方式官方网站</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿你的逆天故事</h3>
+    <p>填写基本信息即可提交，编辑会在三个工作日内查看。你的逆天故事有机会出现在逆天官网与月度来信中。</p>
+    <label for="subName">署名</label>
+    <input id="subName" type="text" placeholder="例如：林悦">
+    <label for="subTitle">故事标题</label>
+    <input id="subTitle" type="text" placeholder="例如：我为什么开始夜跑">
+    <label for="subBody">内容简介</label>
+    <textarea id="subBody" rows="4" placeholder="用两三句话讲清楚你想分享的逆天瞬间"></textarea>
+    <div class="modal-actions">
+      <button class="btn" style="background:#eef2f7;color:#0f1b2d" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容举报</h3>
+    <p>如果发现页面内容有误或存在风险，请告知我们，逆天会尽快核实处理。</p>
+    <label for="reportType">举报类型</label>
+    <input id="reportType" type="text" value="信息有误" readonly>
+    <label for="reportDetail">补充说明</label>
+    <textarea id="reportDetail" rows="3" placeholder="请描述具体问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn" style="background:#eef2f7;color:#0f1b2d" id="closeReport">取消</button>
+      <button class="btn btn-primary" id="sendReport">提交举报</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.innerHTML = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.innerHTML = '☰ 导航';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sectionIds = navLinks.map(function(a){ return a.getAttribute('href').slice(1); });
+  var sections = sectionIds.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          var id = e.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ ro.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('.num[data-count]');
+  var counted = false;
+  function runCounters(){
+    if(counted) return;
+    counted = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.innerHTML.replace(/^\d+/, '');
+      var start = performance.now();
+      var dur = 900;
+      function step(now){
+        var p = Math.min((now - start) / dur, 1);
+        var ease = 1 - Math.pow(1 - p, 3);
+        el.innerHTML = Math.round(target * ease) + suffix;
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ runCounters(); co.disconnect(); } });
+    });
+    var statBox = document.querySelector('.stats');
+    if(statBox) co.observe(statBox);
+  } else { runCounters(); }
+
+  /* 产品筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#prodGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  function filterProducts(cat){
+    var visible = 0;
+    cards.forEach(function(c){
+      var match = (cat === 'all' || c.getAttribute('data-cat') === cat);
+      c.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      filterProducts(chip.getAttribute('data-cat'));
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var span = btn.querySelector('span');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span>' + span.textContent + '</span>';
+      showToast(liked ? '已为这条逆天内容点赞' : '已取消点赞');
+      var fresh = btn;
+      /* 保持事件行为一致，重新绑定不需要：整个 innerHTML 替换后事件丢失 */
+      reattachLike(fresh, base);
+    });
+  });
+  function reattachLike(btn, base){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var cur = parseInt(span.textContent, 10);
+      span.textContent = liked ? cur + 1 : cur - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条逆天内容点赞' : '已取消点赞');
+    });
+  }
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏这条逆天声音' : '已取消收藏');
+    });
+  });
+
+  /* 站内搜索提示与过滤 */
+  var search = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var searchTimer = null;
+  search.addEventListener('input', function(){
+    var v = search.value.trim();
+    clearTimeout(searchTimer);
+    if(!v){
+      searchTip.classList.remove('show');
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyTip.classList.remove('show');
+      return;
+    }
+    searchTip.classList.add('show');
+    searchTip.textContent = '正在查找与“' + v + '”相关的逆天内容…';
+    searchTimer = setTimeout(function(){
+      var visible = 0;
+      cards.forEach(function(c){
+        var text = (c.textContent + ' ' + (c.getAttribute('data-keywords')||'')).toLowerCase();
+        var match = text.indexOf(v.toLowerCase()) > -1;
+        c.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      if(visible === 0){
+        searchTip.textContent = '未找到“' + v + '”相关产品，可尝试“外套”“包”“杯子”。';
+      } else {
+        searchTip.textContent = '找到 ' + visible + ' 个与“' + v + '”相关的逆天产品。';
+      }
+      emptyTip.classList.toggle('show', visible === 0);
+    }, 260);
+  });
+  search.addEventListener('blur', function(){
+    setTimeout(function(){ searchTip.classList.remove('show'); }, 2200);
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('show');
+    document.getElementById('subName').focus();
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    submitModal.classList.remove('show');
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var title = document.getElementById('subTitle').value.trim();
+    if(!name || !title){
+      showToast('请先填写署名与故事标题');
+      return;
+    }
+    submitModal.classList.remove('show');
+    showToast('投稿已收到，感谢你分享逆天故事');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('show');
+  });
+
+  /* 举报弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    reportModal.classList.add('show');
+  });
+  document.getElementById('closeReport').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+  });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+    document.getElementById('reportDetail').value = '';
+    showToast('举报已提交，逆天会尽快核实');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal) reportModal.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Esc 关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      submitModal.classList.remove('show');
+      reportModal.classList.remove('show');
+      searchTip.classList.remove('show');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://nitian.example/#website",
+      "url": "https://nitian.example/",
+      "name": "逆天",
+      "inLanguage": "zh-CN",
+      "description": "逆天品牌官方网站，聚焦逆天生活方式与逆天精神，呈现逆天产品、逆天人物、逆天事件与逆天资讯。",
+      "publisher": { "@id": "https://nitian.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://nitian.example/#organization",
+      "name": "逆天",
+      "alternateName": "逆天品牌",
+      "url": "https://nitian.example/",
+      "description": "逆天品牌以日常器物为载体，长期记录与支持不甘平庸的生活方式。",
+      "email": "hello@nitian.example",
+      "foundingDate": "2017",
+      "areaServed": "CN",
+      "sameAs": [
+        "https://www.weibo.com/",
+        "https://www.xiaohongshu.com/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nitian.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "逆天品牌的名字想表达什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "逆天不代表对抗一切，而是拒绝在未经思考时接受“本来就该这样”，把这种较劲落到产品与人上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "逆天产品为什么强调可修复？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为耐用是逆天最直接的态度。穿戴类产品提供长期维修服务，费用按工时与材料计算，不设隐藏门槛。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "逆天社群如何加入？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在任一门店或线上留下联系方式即可收到活动通知。逆天社群不收费、不设考核，只要求尊重他人与遵守城市公共规则。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
