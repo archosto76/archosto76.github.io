@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族生存实录龙子京_虫族生存实录剧情解析_龙子京角色档案</title>
+<meta name="description" content="虫族生存实录龙子京官方网站，汇集虫族生存实录的世界设定、龙子京角色档案、剧情解析与观众讨论，呈现星际虫群的生存法则与人物命运。">
+<meta name="keywords" content="虫族生存实录,龙子京,虫族生存实录剧情,龙子京角色,星际虫群">
+<meta name="author" content="虫族生存实录龙子京">
+<meta name="theme-color" content="#12263a">
+<link rel="canonical" href="https://chongzu-longzijing.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="虫族生存实录龙子京_虫族生存实录剧情解析_龙子京角色档案">
+<meta property="og:description" content="虫族生存实录龙子京官方网站，汇集世界设定、角色档案、剧情解析与观众讨论。">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#12263a;
+  --brand-light:#3fa7c4;
+  --accent:#e08a2e;
+  --accent-soft:#fbeee0;
+  --bg:#f4f7f9;
+  --surface:#ffffff;
+  --text:#1b2733;
+  --muted:#5b6b7a;
+  --line:#dde6ec;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,38,58,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,38,58,.94);
+  backdrop-filter:blur(8px);
+  color:#e8f2f7;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:#fff;
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  box-shadow:0 0 0 4px rgba(63,167,196,.18);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  color:#fff;border-radius:10px;padding:.4rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.35rem;flex-wrap:wrap;margin-left:auto;}
+.main-nav a{
+  color:#cfe2ec;padding:.4rem .75rem;border-radius:999px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:rgba(63,167,196,.22);color:#fff;text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(63,167,196,.32),transparent 60%),
+    radial-gradient(700px 380px at 8% 90%,rgba(224,138,46,.22),transparent 62%),
+    linear-gradient(160deg,#12263a 0%,#1a3a52 55%,#1f6f8b 100%);
+  color:#eaf4f9;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;color:#d5ecf6;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.25;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:#c9dfea;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.65rem 1.4rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#221202;}
+.btn-primary:hover,.btn-primary:focus{background:#f09d46;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,46,.34);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4f9;border-color:rgba(255,255,255,.28);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);
+  padding:1.2rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0;border-radius:10px;overflow:hidden;}
+.hero-card figcaption{font-size:.85rem;color:#bcd6e2;margin-top:.7rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;}
+.hero-stats div{background:rgba(0,0,0,.18);border-radius:10px;padding:.55rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.15rem;color:#fff;}
+.hero-stats span{font-size:.76rem;color:#b9d3df;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .5rem;font-weight:800;position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:.3rem;border-radius:999px;
+  background:linear-gradient(180deg,var(--brand-light),var(--accent));
+}
+.section-head p{margin:0;color:var(--muted);max-width:52em;}
+.alt{background:var(--surface);}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.about-grid p{margin-top:0;}
+.fact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem;}
+.fact-list li{
+  background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:10px;padding:.7rem .9rem;font-size:.95rem;
+}
+.fact-list b{color:var(--brand-dark);}
+
+/* character */
+.char-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(18,38,58,.14);border-color:var(--brand-light);}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#e6eef3;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted);}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4d0c;border:1px solid #f0d9bd;
+}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--text);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.mini-btn:hover,.mini-btn:focus{background:var(--brand);color:#fff;border-color:var(--brand);text-decoration:none;}
+.mini-btn.liked{background:#e8556d;color:#fff;border-color:#e8556d;}
+.mini-btn.saved{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--text);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover,.chip:focus{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.discuss-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.discuss-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.discuss-item:hover{transform:translateY(-4px);border-color:var(--brand-light);}
+.discuss-item h3{margin:0 0 .4rem;font-size:1rem;}
+.discuss-item p{margin:0 0 .8rem;font-size:.92rem;color:var(--muted);}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-light);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;}
+.timeline span{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.timeline p{margin:.2rem 0 0;font-size:.93rem;color:var(--muted);}
+
+/* faq */
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;margin-bottom:.75rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-light);box-shadow:var(--shadow);}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;}
+details[open] summary::after{content:"–";}
+details p{margin:.6rem 0 0;color:var(--muted);font-size:.94rem;}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf4f9;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.6vw,1.7rem);}
+.cta-band p{margin:0;color:#c6ddea;font-size:.96rem;}
+.signup{display:flex;gap:.5rem;flex-wrap:wrap;}
+.signup input{
+  flex:1 1 180px;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;padding:.65rem 1rem;font-size:.95rem;
+}
+.signup input::placeholder{color:#b8d3e0;}
+.signup-msg{font-size:.86rem;margin-top:.55rem;color:#ffd9a8;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#a9c6d6;padding:2.4rem 0 1.4rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#e8f4fa;font-size:1rem;margin:0 0 .6rem;}
+.site-footer a{color:#a9c6d6;}
+.site-footer a:hover,.site-footer a:focus{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#89a9ba;
+}
+
+/* misc */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(18,38,58,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12263a;color:#eaf4f9;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(18,38,58,.34);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.note{font-size:.85rem;color:var(--muted);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:520px;}
+  .char-grid,.discuss-grid{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;margin-top:.6rem;
+    border-top:1px solid rgba(255,255,255,.12);padding-top:.6rem;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.55rem .8rem;border-radius:8px;}
+  .char-grid,.discuss-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .site-footer{padding-bottom:3.6rem;}
+}
+@media (max-width:420px){
+  body{font-size:.96rem;}
+  .hero-stats{grid-template-columns:1fr;text-align:left;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">虫族生存实录龙子京</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#overview" class="active">故事概述</a>
+      <a href="#character">龙子京档案</a>
+      <a href="#discuss">生存法则</a>
+      <a href="#timeline">剧情脉络</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#subscribe">加入观测站</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">星际题材 · 生存叙事</span>
+        <h1>虫族生存实录<em>龙子京</em>：在虫群围城的第七年，如何活到第九个黎明</h1>
+        <p class="lead">《虫族生存实录》以档案体记录一支星舰殖民队与虫群共处的漫长岁月。龙子京作为幸存者之一，用零碎的观测笔记、物资清单与求救信号，拼出一部关于秩序、运气与选择的生存史。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#character">查看龙子京档案</a>
+          <a class="btn btn-ghost" href="#overview">先读故事概述</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=900&q=70" alt="虫族生存实录龙子京故事的深空虫群观测示意图，星云中漂浮的密集光点" width="900" height="560" loading="eager">
+          <figcaption>观测记录 No.117：虫群前沿与殖民舱外壁的最近距离，约 1.4 公里。</figcaption>
+        </figure>
+        <div class="hero-stats">
+          <div><strong>7</strong><span>定居年限</span></div>
+          <div><strong>14</strong><span>重要事件</span></div>
+          <div><strong>1</strong><span>最终观测者</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>《虫族生存实录》讲的是什么</h2>
+        <p>这不是一部以战斗为爽点的故事，而是一部把镜头压在资源配额、睡眠周期和信任成本上的生存叙事。它关心的核心问题是：当外部的威胁长期存在，人类内部会先长出什么样子的规则。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>星舰「长庚号」在第七次跃迁后偏离预定航线，降落在一颗被虫群包围的岩质行星。殖民队残余的三十七人被压缩进三号生活舱，启动了名为「生存实录」的日志制度：每人每天必须上传一段观测记录、一份物资消耗清单，以及一条自愿提交的私人判断。制度最初是为了追责，后来变成了唯一的心理支撑。</p>
+          <p>《虫族生存实录》的世界观并不依赖宏大特效，而是用密度感制造压迫：虫群不主动进攻，它们只是持续靠近，用几毫米一天的推进速度考验人的耐心。时间因此成了最昂贵的资源，龙子京在这一环境里被推到一个反复做选择的位置上。</p>
+          <p>故事的时间跨度长达七年。前两年是混乱与错误判断，第三到第五年是制度化建设，第六年虫群活动周期突然改变，第七年则进入了几乎静止的对峙期。这种节奏让观众不得不重新思考「生存」的含义——它并非一次次紧张的逃亡，而更像是把日常生活重新组织起来，直到它能承受长期的压力。</p>
+        </div>
+        <div>
+          <ul class="fact-list">
+            <li><b>题材定位：</b>星际殖民 × 生存档案 × 群像叙事</li>
+            <li><b>核心场景：</b>三号生活舱、外壁巡检道、废弃货舱、地下冷凝层</li>
+            <li><b>叙述方式：</b>观测日志、物资清单、语音残片交叉拼合</li>
+            <li><b>关键母题：</b>配给制度、信息透明度、群体记忆与个体判断</li>
+            <li><b>代表性场景：</b>第 402 天的舱压失衡事故、第 1160 天的第一次越界谈判尝试</li>
+            <li><b>叙事特色：</b>以日常细节构建危险感，避免直白的战斗描写</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="character">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>龙子京角色档案：那个负责记录的人</h2>
+        <p>在《虫族生存实录》的群像里，龙子京不是战斗力最强的，也不是最会说服人的。他的价值在于把混乱的现实固定成可以被讨论的信息，因此他经常被推到最不舒服的位置。</p>
+      </div>
+      <div class="char-grid">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录龙子京角色档案配图，夜间岩地上的微弱观测灯光" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">观测员</span>
+            <h3>身份与职责</h3>
+            <p>龙子京原本负责殖民队的环境监测与数据归档。事故后，他接手了「生存实录」日志系统的维护，每天核对二十三项环境指标，并在晨会前把变化归档。这个岗位听起来安全，实际上最容易被指责隐瞒真相。</p>
+            <div class="card-actions">
+              <button class="mini-btn" data-like="c1" type="button">♡ 赞同 128</button>
+              <button class="mini-btn" data-save="s1" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录龙子京相关的轨道网络数据可视化配图" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">性格侧写</span>
+            <h3>谨慎到近乎固执</h3>
+            <p>他习惯把判断拆成可验证的条目：先记录，再假设，最后才行动。这让他多次避开了贸然的探索事故，也让他在最需要果断的时刻显得迟缓。故事里他为此付出过代价，也因此被队友称为「把犹豫写进报告的人」。</p>
+            <div class="card-actions">
+              <button class="mini-btn" data-like="c2" type="button">♡ 赞同 96</button>
+              <button class="mini-btn" data-save="s2" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录龙子京故事中的深空星云背景图" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">关键抉择</span>
+            <h3>第 1160 天的选择</h3>
+            <p>当虫群活动周期改变时，龙子京坚持把完整数据公之于众，即使这意味着推翻自己此前「暂缓撤离」的建议。他在这段日志里写下：真相不会因为被晚一天知道而变得温和。这一决定成为全篇的转折点。</p>
+            <div class="card-actions">
+              <button class="mini-btn" data-like="c3" type="button">♡ 赞同 154</button>
+              <button class="mini-btn" data-save="s3" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="discuss" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>生存法则：观众整理的九条经验</h2>
+        <p>《虫族生存实录》播出后，观众围绕龙子京的日志整理出大量可操作的生存经验。下面这些条目按主题分类，支持关键词检索与标签筛选。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="filterInput" placeholder="搜索关键词，例如：配给、外壁、信任……" aria-label="搜索生存法则条目">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="资源" type="button">资源</button>
+        <button class="chip" data-filter="安全" type="button">安全</button>
+        <button class="chip" data-filter="心理" type="button">心理</button>
+      </div>
+      <div class="discuss-grid" id="discussGrid">
+        <article class="discuss-item" data-tags="资源 心理">
+          <h3>配给要公开到克</h3>
+          <p>龙子京在日志里坚持把每份配给精确到克并公开张贴。看似麻烦，却把猜疑从「是不是有人多拿」转移到了「规则是否需要修改」，讨论因此变得可以推进。</p>
+        </article>
+        <article class="discuss-item" data-tags="安全 资源">
+          <h3>巡检道必须两人同行</h3>
+          <p>外壁巡检是最容易出事的位置。故事中两次事故都发生在单人行进时，之后制度明确规定：任何越出舱门的动作都需要一名观察员在通讯中持续确认呼吸与位置。</p>
+        </article>
+        <article class="discuss-item" data-tags="心理">
+          <h3>允许表达恐惧，但需附上行动</h3>
+          <p>晨会规则要求发言者可以陈述恐惧，但需要同时给出至少一个可执行的小动作。这条规则缓解了情绪传染，也避免会议沦为单纯的抱怨场。</p>
+        </article>
+        <article class="discuss-item" data-tags="安全">
+          <h3>不追逐异常信号</h3>
+          <p>虫群的诱导信号常常模仿求救频率。龙子京的做法是先比对历史样本，确认信号模式不匹配后才启动响应，这条经验后来被称为「三分钟冷却原则」。</p>
+        </article>
+        <article class="discuss-item" data-tags="资源 安全">
+          <h3>冗余比效率更重要</h3>
+          <p>卧舱曾为节省空间而拆除备用气阀，直到第 402 天的舱压失衡事故让所有人明白：在这种环境里，冗余不是浪费，而是把风险折算成时间的方式。</p>
+        </article>
+        <article class="discuss-item" data-tags="心理 资源">
+          <h3>保留一项与生存无关的习惯</h3>
+          <p>龙子京每天坚持手写日志，哪怕内容只有三行。这个动作看似低效，却成为群体维持时间感、避免长期应激崩溃的重要锚点。</p>
+        </article>
+        <article class="discuss-item" data-tags="安全 心理">
+          <h3>承认不确定，并标注置信度</h3>
+          <p>他的记录里常出现「置信度约六成」这样的表述。明确区分已知与推测，让后来的判断能够被追溯，也减少了事故后的互相指责。</p>
+        </article>
+        <article class="discuss-item" data-tags="资源">
+          <h3>建立可交换的沉默时间</h3>
+          <p>生活舱推行「沉默配额」：每人每天有两小时可不参与任何讨论。龙子京认为，长期共处中，不被打扰的时间同样是资源，需要被制度保护。</p>
+        </article>
+        <article class="discuss-item" data-tags="安全 资源">
+          <h3>撤离方案要能在一小时内启动</h3>
+          <p>所有关键物资必须保持「可单包携带」状态，这是龙子京在第 1160 天后补上的最后一条。它的价值在于把决策成本压缩到最小。</p>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的条目，试试更换关键词：资源、安全、心理。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>剧情脉络：七年里的十四个关键节点</h2>
+        <p>按时间顺序梳理《虫族生存实录》的主要节点，帮助理解龙子京的每一次选择处在怎样的压力之下。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>第 1 年 · 偏离航线</span>
+          <h3>长庚号迫降岩质行星</h3>
+          <p>跃迁误差让星舰失去返航坐标，三十七名队员在三号生活舱开始长期驻留。龙子京被指定为环境数据记录人。</p>
+        </li>
+        <li>
+          <span>第 1 年 · 第一次误判</span>
+          <h3>虫群被当成气象现象</h3>
+          <p>早期观测把虫群前沿误读为尘埃云，导致一次无防护外探。事故后队伍建立双人复核制度，这也是「生存实录」日志的起点。</p>
+        </li>
+        <li>
+          <span>第 2 年 · 配给改革</span>
+          <h3>从「按人分配」到「按任务分配」</h3>
+          <p>龙子京提出把配给与任务强度绑定，引发激烈争论，最终以试行两周的方式通过，并保留申诉渠道。</p>
+        </li>
+        <li>
+          <span>第 2 年 · 第 402 天</span>
+          <h3>舱压失衡事故</h3>
+          <p>因备用气阀被拆除，生活舱在夜间失压。全员转移至货舱并靠手工封堵，成为故事里最紧张的一段。</p>
+        </li>
+        <li>
+          <span>第 3 年 · 制度化</span>
+          <h3>晨会与日志双轨运行</h3>
+          <p>每天十五分钟晨会、每晚一条日志，成为固定制度。龙子京开始在记录中标注置信度，群体沟通效率明显提升。</p>
+        </li>
+        <li>
+          <span>第 4 年 · 地下冷凝层</span>
+          <h3>发现稳定水源</h3>
+          <p>取水队沿冷凝层向下打通通道，生存条件首次出现正向变化。虫群活动范围也随之下移，风险与收益同时上升。</p>
+        </li>
+        <li>
+          <span>第 4 年 · 分歧</span>
+          <h3>是否向虫群边界试探</h3>
+          <p>关于是否主动接近虫群前沿，队伍分成两派。龙子京认为数据不足，坚持暂缓，这一决定保存了人手但耗尽了部分人的耐心。</p>
+        </li>
+        <li>
+          <span>第 5 年 · 通讯重建</span>
+          <h3>收到一段不完整的回应</h3>
+          <p>废弃中继站恢复工作，一段疑似外部回应的信号被接收。龙子京用样本比对确认它属于诱导信号，避免了队伍覆灭。</p>
+        </li>
+        <li>
+          <span>第 5 年 · 群像转折</span>
+          <h3>两名队员离队</h3>
+          <p>两名成员带着轻装物资试图沿巡检道向外突围，之后再无记录。这件事成为队伍内部最沉重的记忆。</p>
+        </li>
+        <li>
+          <span>第 6 年 · 周期突变</span>
+          <h3>虫群活动节律改变</h3>
+          <p>推进速度由缓慢变为间歇性聚集。龙子京的模型首次失效，他选择在报告中直接写明「无法预测」。</p>
+        </li>
+        <li>
+          <span>第 6 年 · 第 1160 天</span>
+          <h3>公开全部数据</h3>
+          <p>龙子京推翻自己此前建议，将原始数据完整公开。队伍因此重新评估方案，撤离准备进入倒计时。</p>
+        </li>
+        <li>
+          <span>第 7 年 · 静止对峙</span>
+          <h3>虫群在前沿停下</h3>
+          <p>推进停止，但信号密度上升。队伍利用这段窗口完成物资打包与通道评估，气氛既松缓又紧绷。</p>
+        </li>
+        <li>
+          <span>第 7 年 · 记录交接</span>
+          <h3>日志改为双人维护</h3>
+          <p>龙子京将归档职责拆成两份，避免个人判断成为唯一信息源。这一安排被视为「生存实录」制度的成熟标志。</p>
+        </li>
+        <li>
+          <span>第 7 年 · 最后一篇</span>
+          <h3>留给后来者的说明</h3>
+          <p>最后一篇日志没有结论，只留下九条可执行的经验与一句提醒：先记录，再决定。《虫族生存实录》由此收束。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于《虫族生存实录龙子京》的常见疑问</h2>
+        <p>整理新观众最常提出的问题，点击即可展开。</p>
+      </div>
+      <details open>
+        <summary>《虫族生存实录》是纪录片还是虚构叙事？</summary>
+        <p>它以档案体写成的虚构叙事，采用日志、清单和通讯残片等形式模拟真实记录效果。之所以读起来像纪录片，是因为大量细节围绕环境指标、物资消耗与时间节点展开，减少了戏剧化处理。</p>
+      </details>
+      <details>
+        <summary>龙子京为什么被称为「负责记录的人」？</summary>
+        <p>他被安排维护「生存实录」日志系统，每天核对二十三项环境指标并归档。他的记录既承担了追责功能，也在很长时间里成为队伍唯一稳定的信息锚点，因此有了这个称呼。</p>
+      </details>
+      <details>
+        <summary>第 1160 天的选择到底改变了什么？</summary>
+        <p>这一天的关键是信息透明。此前部分数据由少数人掌握，导致方案反复；公开之后，队伍虽然不得不面对更难看的现实，但方案讨论效率明显提高，撤离准备也因此得以启动。</p>
+      </details>
+      <details>
+        <summary>页面里的「生存法则」是否有实际参考价值？</summary>
+        <p>这些条目来自故事设定与观众讨论的整理，属于叙事层面的经验总结。其中关于冗余、信息透明、分歧确认的方式，对理解团队协作与长期压力管理有一定启发，但不构成任何实际生存建议。</p>
+      </details>
+      <details>
+        <summary>还能在哪里继续了解相关内容？</summary>
+        <p>可以通过本页导航进入角色档案、剧情脉络与订阅区域。订阅后会在新内容更新时收到提醒，包括新增的观测记录解读与角色侧写。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入观测站，跟上《虫族生存实录》的更新</h2>
+          <p>每期新内容上线时，我们会推送一段简短摘要：新的龙子京日志解读、虫群活动周期复盘，以及观众整理的生存经验条目。不做频繁打扰，只保留值得看的部分。</p>
+        </div>
+        <div>
+          <form class="signup" id="signupForm" novalidate>
+            <input type="email" id="emailInput" placeholder="输入你的邮箱" aria-label="订阅邮箱">
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="signup-msg" id="signupMsg" role="status"></p>
+        </div>
+      </div>
+      <p class="note" style="margin-top:1rem;">提示：页面中的观测数字、日期与角色细节均属叙事设定，仅用于呈现《虫族生存实录》的故事氛围。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>虫族生存实录龙子京</h3>
+        <p>以档案体讲述一场长期的星际生存叙事：记录、判断与选择，比冲锋更接近这部作品的核心。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">故事概述</a></li>
+          <li><a href="#character">龙子京档案</a></li>
+          <li><a href="#discuss">生存法则</a></li>
+          <li><a href="#timeline">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虫族生存实录龙子京</span>
+      <span>观测记录持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = btn.textContent.match(/(\d+)/);
+      var n = m ? parseInt(m[1],10) : 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.textContent = (liked ? '♥ 已赞同 ' : '♡ 赞同 ') + n;
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 关键词筛选 + 标签筛选 */
+  var filterInput = document.getElementById('filterInput');
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#discussGrid .discuss-item');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (filterInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '');
+      var text = item.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(tagOk && kwOk){
+        item.hidden = false;
+        visible++;
+      } else {
+        item.hidden = true;
+      }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  filterInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('signupForm');
+  var emailInput = document.getElementById('emailInput');
+  var signupMsg = document.getElementById('signupMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      signupMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    signupMsg.textContent = '订阅成功，观测站更新时会提醒你。';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "虫族生存实录龙子京",
+      "alternateName": "虫族生存实录",
+      "url": "https://chongzu-longzijing.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "虫族生存实录龙子京官方网站，汇集世界设定、龙子京角色档案、剧情脉络与观众讨论。"
+    },
+    {
+      "@type": "Brand",
+      "name": "虫族生存实录龙子京",
+      "slogan": "先记录，再决定",
+      "url": "https://chongzu-longzijing.example.com/"
+    }
+  ]
+}
+</script>
+</body>
+</html>
