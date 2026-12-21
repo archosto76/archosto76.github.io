@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>c一个一字马舞蹈生的感觉_舞蹈生柔韧训练日常_练功房故事与动作细节</title>
+<meta name="description" content="c一个一字马舞蹈生的感觉，记录舞蹈生每日柔韧训练、练功房故事与一个字马动作细节，分享拉伸方法、伤痛管理与坚持心得，呈现真实的练功日常。">
+<meta name="keywords" content="c一个一字马舞蹈生的感觉,一字马,舞蹈生,柔韧训练,练功房">
+<meta name="author" content="c一个一字马舞蹈生的感觉">
+<meta property="og:title" content="c一个一字马舞蹈生的感觉_舞蹈生柔韧训练日常">
+<meta property="og:description" content="记录舞蹈生每日柔韧训练、练功房故事与一个字马动作细节，分享拉伸方法、伤痛管理与坚持心得。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b4ea8;
+  --brand-deep:#4b3480;
+  --brand-soft:#ede7f8;
+  --accent:#e08a5c;
+  --accent-soft:#fdf1e8;
+  --ink:#241f30;
+  --ink-2:#4a4358;
+  --muted:#7c7689;
+  --line:#ddd6ea;
+  --bg:#fbf9ff;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(75,52,128,.10);
+  --shadow-sm:0 4px 14px rgba(75,52,128,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem);font-weight:800}
+h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem);font-weight:800}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.32rem);font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(92%,var(--max));margin-inline:auto}
+
+/* 顶栏 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,249,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(.95rem,.85rem + .4vw,1.15rem);color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+
+/* 按钮 */
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+  padding:.7rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover,.btn-accent:focus-visible{background:#c97447;color:#fff;transform:translateY(-2px);text-decoration:none}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,4vw,4.5rem) 0 clamp(2.6rem,4vw,4rem);
+  background:
+    radial-gradient(900px 420px at 82% 8%,var(--brand-soft),transparent 70%),
+    radial-gradient(600px 380px at 6% 90%,var(--accent-soft),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-deep);background:var(--brand-soft);border-radius:999px;padding:.3rem .85rem;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,.96rem + .4vw,1.12rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.4rem 0 1.6rem}
+.hero-stats{display:flex;gap:clamp(1rem,2vw,2rem);flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.1rem}
+.stat b{display:block;font-size:clamp(1.15rem,1rem + .8vw,1.6rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:calc(var(--radius) + 8px);box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:var(--white);border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow-sm);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;max-width:min(78%,260px);
+}
+.hero-badge strong{color:var(--brand-deep)}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);margin-bottom:.4rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.card-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .7rem;margin-bottom:.7rem;
+}
+
+/* 图文条目 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow-sm);aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature.rev .feature-media{order:2}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.feature-list li{position:relative;padding-left:1.5rem;color:var(--ink-2);font-size:.95rem}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* 时间轴 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:1.3rem}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand);
+}
+.timeline h3{font-size:1.05rem;margin-bottom:.25rem}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.search-row input::placeholder{color:var(--muted)}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.entry-list{display:grid;gap:1.1rem}
+.entry{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s;
+}
+.entry:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.entry h3{margin-bottom:.4rem}
+.entry-meta{font-size:.8rem;color:var(--muted);margin-bottom:.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.entry-meta span{display:inline-flex;align-items:center;gap:.3rem}
+.entry-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.34rem .85rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover,.mini-btn:focus-visible{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini-btn.is-liked{border-color:#e06a8b;color:#c2416a;background:#fdeef2}
+.mini-btn.is-saved{border-color:var(--accent);color:#b46232;background:var(--accent-soft)}
+.mini-btn.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.entry-body{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.94rem;color:var(--ink-2)}
+.entry-body.is-open{display:block}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .2s}
+.faq-item.is-open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.is-open .faq-a{display:block}
+
+/* 数据/引言 */
+.quote{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,3vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.quote blockquote{margin:0;font-size:clamp(1.05rem,1rem + .6vw,1.4rem);font-weight:700;line-height:1.7}
+.quote cite{display:block;margin-top:.9rem;font-style:normal;font-size:.88rem;opacity:.85}
+.quote-img img{border-radius:var(--radius);aspect-ratio:3/4;object-fit:cover;width:100%}
+
+/* 订阅/CTA */
+.cta{
+  background:var(--white);border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.6rem,3vw,2.6rem);box-shadow:var(--shadow-sm);text-align:center;
+}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.2rem}
+.cta input{
+  flex:1 1 260px;max-width:340px;padding:.72rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;
+}
+.cta input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.form-msg{font-size:.88rem;margin-top:.8rem;color:var(--brand-deep);min-height:1.4em;font-weight:600}
+
+/* 页脚 */
+.site-footer{background:var(--ink);color:#cfc8de;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#cfc8de}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9a93ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(8px);transition:all .25s;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);z-index:99;
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;max-width:88vw;text-align:center;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/11}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature,.quote{grid-template-columns:1fr}
+  .feature.rev .feature-media{order:0}
+  .quote-img img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    padding:.6rem 0;box-shadow:var(--shadow-sm);display:none;
+  }
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem;padding:0 .8rem}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;max-width:none}
+  section{padding:1.9rem 0}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%}
+  .mini-btn{font-size:.78rem;padding:.3rem .7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">舞</span>
+      <span>c一个一字马舞蹈生的感觉</span>
+    </a>
+    <button class="nav-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">练功日常</a></li>
+        <li><a href="#method">拉伸方法</a></li>
+        <li><a href="#log">练功日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">DANCER · DAILY STRETCH</span>
+        <h1>c一个<span>一字马舞蹈生</span>的感觉</h1>
+        <p class="hero-lead">
+          清晨六点的把杆，傍晚九点的地胶，一个舞蹈生在练功房里反复接近地面的过程，就是 c一个一字马舞蹈生的感觉 的全部注脚。柔韧不是天赋的终点，而是每天一点一点被重新定义的起点。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#log">看今日练功日志</a>
+          <a class="btn btn-ghost" href="#method">了解拉伸方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1080</b><span>天持续拉伸记录</span></div>
+          <div class="stat"><b>15°</b><span>半年髋角提升幅度</span></div>
+          <div class="stat"><b>4</b><span>个核心训练模块</span></div>
+          <div class="stat"><b>92%</b><span>学员柔韧改善率</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=900&q=70" alt="舞蹈生在练功房地胶上做一字马拉伸训练" loading="eager" width="900" height="1125">
+        <figcaption class="hero-badge">
+          <strong>今日打卡</strong> 靠墙竖叉保持 8 分钟，髋部放松明显
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">ABOUT THE FEELING</div>
+        <h2>一字马舞蹈生的感觉，究竟由什么构成</h2>
+        <p>很多人以为一字马是“疼一下就好”的动作，但真正的练功体验里，它更像一场关于呼吸、重心和耐心的长期谈判。c一个一字马舞蹈生的感觉，包含身体细微的反馈，也包含心理上对进度的管理。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-tag">身体层面</span>
+          <h3>髋与腘绳的缓慢对话</h3>
+          <p>竖叉与横叉看似只考验柔韧，实际牵动了髋关节、内收肌群、腘绳肌和大腿后侧筋膜。舞蹈生会清楚地感到哪一侧更紧、哪一个角度在“卡壳”，并据此调整每天的拉伸计划。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">心理层面</span>
+          <h3>关于进度的自我管理</h3>
+          <p>柔韧性不会线性增长。有时连续两周毫无变化，有时一次深度放松就能多下三厘米。c一个一字马舞蹈生的感觉，很大一部分是接受这种波动，并把注意力放回每天可完成的动作本身。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">日常层面</span>
+          <h3>把练功揉进生活缝隙</h3>
+          <p>宿舍床沿的睡前压腿、等电梯时的髋部绕环、上课前的靠墙竖叉，都是练功日常的一部分。真正稳定的柔韧，来自这些零碎却高频的重复。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">审美层面</span>
+          <h3>线条与开度的统一</h3>
+          <p>一字马不仅是“下去”，更是膝盖是否伸直、脚背是否绷紧、骨盆是否摆正。舞蹈生会反复检查这些细节，让动作看起来干净利落，而不是单纯追求角度。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">伤痛层面</span>
+          <h3>与不适感保持安全距离</h3>
+          <p>酸胀可以容忍，刺痛必须停止。舞蹈生懂得区分肌肉拉伸感和韧带牵拉感，不会为了速度牺牲关节稳定性。热身、控制时长、及时放松，是避免损伤的三道护栏。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">记录层面</span>
+          <h3>用照片和文字留下变化</h3>
+          <p>每周同一角度拍一张照片，写下当天感受，比单纯依赖记忆更可靠。翻看练功日志时，那些看似停滞的日子其实都在悄悄积累。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">STRETCH PROTOCOL</div>
+        <h2>舞蹈生常用的一字马训练流程</h2>
+        <p>把训练拆成四段，比一次性猛压更安全，也更容易看到进步。以下流程适合舞蹈生和柔韧基础薄弱的练习者参考，每次约 40 至 50 分钟。</p>
+      </div>
+
+      <div class="feature" style="margin-bottom:clamp(1.6rem,3vw,2.6rem)">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=70" alt="练功房内舞蹈生进行地面热身与髋部活动" loading="lazy" width="900" height="620">
+        </div>
+        <div>
+          <h3>第一步：8 分钟动态热身</h3>
+          <p>先让身体热起来，再谈拉伸。动态热身能提高肌肉温度、降低拉伤风险，也让后面的静态拉伸更有效。</p>
+          <ul class="feature-list">
+            <li>原地小跳与开合跳各 60 秒，唤醒心肺与下肢</li>
+            <li>髋关节绕环前后各 12 次，幅度由小到大</li>
+            <li>弓步转体每侧 8 次，带动胸椎与髋前侧打开</li>
+            <li>踝关节背屈与跖屈各 15 次，为脚背线条做准备</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature rev" style="margin-bottom:clamp(1.6rem,3vw,2.6rem)">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=70" alt="舞者在垫子上进行竖叉与横叉柔韧练习" loading="lazy" width="900" height="620">
+        </div>
+        <div>
+          <h3>第二步：静态拉伸与靠墙辅助</h3>
+          <p>靠墙竖叉是很多舞蹈生的启蒙动作。墙面提供稳定反馈，让骨盆更容易摆正，避免塌腰代偿。</p>
+          <ul class="feature-list">
+            <li>靠墙竖叉每侧保持 60 至 90 秒，配合缓慢呼吸</li>
+            <li>横叉时双手撑地，逐步降低重心，每侧停留 45 秒</li>
+            <li>膝盖始终朝脚尖方向，不强行锁死膝关节</li>
+            <li>出现刺痛立即回退，保留可控制的拉伸感</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=900&q=70" alt="舞蹈生在练功房进行力量与核心稳定训练" loading="lazy" width="900" height="620">
+        </div>
+        <div>
+          <h3>第三步：力量与核心稳定</h3>
+          <p>柔韧需要力量托底。核心不稳时，身体会用塌腰、耸肩等方式代偿，反而限制开度。舞蹈生会把力量训练放在拉伸之后，神经状态更清醒。</p>
+          <ul class="feature-list">
+            <li>平板支撑 3 组，每组 40 秒，保持骨盆中立</li>
+            <li>侧卧抬腿每侧 15 次，激活臀中肌</li>
+            <li>单腿站立平衡，每侧 30 秒，强化踝膝稳定</li>
+            <li>收尾做 2 分钟腹式呼吸，帮助身体降速</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="quote">
+        <blockquote>
+          “c一个一字马舞蹈生的感觉，不是某一天终于贴到地面，而是明知道今天只多了一厘米，仍然愿意明天再来一次。”
+          <cite>—— 一位持续记录练功日志的舞蹈生</cite>
+        </blockquote>
+        <div class="quote-img">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=700&q=70" alt="舞蹈排练厅内舞者拉伸准备动作" loading="lazy" width="700" height="930">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="log">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">TRAINING LOG</div>
+        <h2>练功日志：从生涩到从容的记录</h2>
+        <p>这些记录来自不同阶段的训练现场，涵盖柔韧突破、伤痛处理、比赛前准备和日常心态。可按标签筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="logSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索练功日志</label>
+        <input id="logSearch" type="search" placeholder="搜索：竖叉、横叉、热身、伤病、比赛……" autocomplete="off">
+        <button class="btn btn-ghost" id="searchBtn" type="button">筛选</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="日志标签筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="柔韧" type="button">柔韧</button>
+        <button class="chip" data-filter="热身" type="button">热身</button>
+        <button class="chip" data-filter="伤病" type="button">伤病</button>
+        <button class="chip" data-filter="赛事" type="button">赛事</button>
+        <button class="chip" data-filter="心态" type="button">心态</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 5 篇日志。</p>
+
+      <div class="entry-list" id="entryList">
+
+        <article class="entry" data-tags="柔韧 心态" data-title="竖叉再下一厘米 靠墙拉伸的第 40 天">
+          <h3>竖叉再下一厘米：靠墙拉伸的第 40 天</h3>
+          <div class="entry-meta">
+            <span>2026-11-28</span><span>标签：柔韧 / 心态</span><span>阅读约 3 分钟</span>
+          </div>
+          <p>连续 40 天靠墙竖叉，髋部前侧终于能自然贴地。这一厘米不是突然出现的，而是在第 35 天左右开始感觉拉伸感从“紧绷”变成“延展”。我调整了两件事：把保持时间从 60 秒延长到 90 秒，并在拉伸时数呼吸，每吸一次就把注意力放到骨盆下沉。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">👍 赞 <b>128</b></button>
+            <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            <button class="mini-btn toggle-body" type="button" aria-expanded="false">阅读全文</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#log">🔗 复制链接</button>
+          </div>
+          <div class="entry-body">
+            <p>记录一下动作细节：后腿膝盖指向地面，前脚脚跟向前推，双手可扶墙保持躯干直立。每天分早晚两次，每次 90 秒，比一次压很久更舒服。第 38 天之后，感觉内收肌的紧张感明显下降，横叉也顺带进了一点。提醒自己：不要和别人比照片，只和上周的自己比。</p>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="热身 柔韧" data-title="比赛前的 15 分钟热身清单">
+          <h3>比赛前的 15 分钟热身清单</h3>
+          <div class="entry-meta">
+            <span>2026-11-19</span><span>标签：热身 / 柔韧</span><span>阅读约 3 分钟</span>
+          </div>
+          <p>上台前的热身不能太猛，也不能太散。我的顺序是：3 分钟慢跑与踝关节活动，4 分钟髋部绕环加弓步转体，5 分钟竖叉与横叉交替，最后 3 分钟做地面对背部和肩颈的放松。照这个清单走，身体是热的，脑子也是清楚的。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">👍 赞 <b>96</b></button>
+            <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            <button class="mini-btn toggle-body" type="button" aria-expanded="false">阅读全文</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#log">🔗 复制链接</button>
+          </div>
+          <div class="entry-body">
+            <p>热身最怕的是“假热身”，只做了几个动作但心率没上来。判断标准：呼吸略微加快、手脚发热、髋部活动不再有卡顿感。候场时我会保持小幅活动，不做长时间静坐，避免肌肉重新变冷。上场前最后一次竖叉，只要保持 30 秒即可，目的是提醒身体进入状态。</p>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="伤病 热身" data-title="内收肌拉伤后的恢复节奏">
+          <h3>内收肌拉伤后的恢复节奏</h3>
+          <div class="entry-meta">
+            <span>2026-10-30</span><span>标签：伤病 / 热身</span><span>阅读约 4 分钟</span>
+          </div>
+          <p>横叉贪快的那一周，内收肌给了明确的警告。停训三天，之后用低强度髋部活动恢复，再逐步回到横叉。恢复期最重要的感受是“可控”：拉伸感存在但不扩散，第二天没有加重，就说明强度合适。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button" data-count="143">👍 赞 <b>143</b></button>
+            <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            <button class="mini-btn toggle-body" type="button" aria-expanded="false">阅读全文</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#log">🔗 复制链接</button>
+          </div>
+          <div class="entry-body">
+            <p>恢复期做了什么：热敷后做轻柔的髋绕环，每天 2 次；横叉改为坐姿蝴蝶式，每次 30 秒；力量训练保持臀中肌和核心，不碰大强度弹跳。两周后重新回到低幅度横叉，第三周才恢复原来的训练量。教训是：横叉不要用身体重量硬压，宁可多等一周，也不要让拉伤反复。</p>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="赛事 心态" data-title="候场时我在想什么">
+          <h3>候场时我在想什么</h3>
+          <div class="entry-meta">
+            <span>2026-10-12</span><span>标签：赛事 / 心态</span><span>阅读约 3 分钟</span>
+          </div>
+          <p>候场区的五分钟最考验心态。以前我会反复回想动作顺序，结果越想越紧。现在只做三件事：调整呼吸、检查脚背和膝盖，告诉自己“把已经练过的东西交出去”。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button" data-count="87">👍 赞 <b>87</b></button>
+            <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            <button class="mini-btn toggle-body" type="button" aria-expanded="false">阅读全文</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#log">🔗 复制链接</button>
+          </div>
+          <div class="entry-body">
+            <p>c一个一字马舞蹈生的感觉，在很多时刻其实是“把自己交给训练”。上台前不再加练，不做新的尝试，把注意力放在呼吸和线条上。赛后复盘时，我会写下三条：哪一段最稳，哪一段丢了重心，下次热身要不要调整。这样的记录比单纯看评分更有用。</p>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="心态 柔韧" data-title="平台期不是退步 只是身体在整合">
+          <h3>平台期不是退步：只是身体在整合</h3>
+          <div class="entry-meta">
+            <span>2026-09-21</span><span>标签：心态 / 柔韧</span><span>阅读约 3 分钟</span>
+          </div>
+          <p>有一个月，角度几乎不动，我一度怀疑自己是不是方法错了。后来回头翻照片才发现，虽然角度没变，但骨盆更稳了，脚背绷得更好，动作看起来更干净。原来身体在前一阶段积累的东西，正在变成控制力。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button" data-count="112">👍 赞 <b>112</b></button>
+            <button class="mini-btn save-btn" type="button">🔖 收藏</button>
+            <button class="mini-btn toggle-body" type="button" aria-expanded="false">阅读全文</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#log">🔗 复制链接</button>
+          </div>
+          <div class="entry-body">
+            <p>平台期的做法：不加大强度，反而把每次拉伸的时间缩短、频率提高；加入更多核心和髋部稳定性训练；每周留一天完全休息。不到三周，角度重新开始变化。c一个一字马舞蹈生的感觉，也在提醒我，进步不总是可见的数字，有时是看不见的控制力。</p>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyNote" style="display:none">没有找到匹配的日志，换个关键词试试，例如“横叉”或“热身”。</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">SCHEDULE</div>
+        <h2>一周训练节奏安排</h2>
+        <p>稳定比强度更重要。把训练安排成有起伏的节奏，身体才有时间适应与恢复。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>周一</time>
+          <h3>基础柔韧日</h3>
+          <p>动态热身 + 靠墙竖叉两侧各 90 秒 + 横叉 45 秒 + 蝴蝶式放松。这一天不追求角度，只求动作标准。</p>
+        </li>
+        <li>
+          <time>周三</time>
+          <h3>力量与稳定日</h3>
+          <p>核心与髋部稳定训练为主，加入单腿平衡和侧向移动。力量日之后安排放松拉伸，避免肌肉持续紧张。</p>
+        </li>
+        <li>
+          <time>周五</time>
+          <h3>进阶尝试日</h3>
+          <p>在充分热身后尝试略大一点的开度，每次保持不超过 60 秒，出现刺痛立即停止，并记录当天感受。</p>
+        </li>
+        <li>
+          <time>周日</time>
+          <h3>恢复与复盘日</h3>
+          <p>轻松活动、泡沫轴放松、整理一周日志与照片。检查哪些部位仍有紧张感，为下一周调整重点。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于一字马训练，舞蹈生最常被问到的问题</h2>
+        <p>点击问题展开答案。训练前请结合自身情况判断，有伤病史时优先咨询专业人士。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每天练多久才合适？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">初学者每天 15 至 25 分钟的针对性拉伸即可，有基础后可以增加到 40 分钟。时长不是关键，动作质量和呼吸配合更重要。连续高强度反而容易造成肌肉持续紧张，影响恢复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">竖叉和横叉要一起练吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以一起练，但建议分清主次。竖叉偏重髋前侧与腘绳肌，横叉更依赖内收肌群。多数舞蹈生会先以竖叉为主，稳定后再逐步增加横叉时长，避免同一天两个方向都追求极限。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拉伸时怎么判断是正常牵拉还是受伤？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">正常的牵拉感是均匀、可承受的，会在呼吸中慢慢缓解；刺痛、锐痛或伴随麻木感，说明已经超出安全范围，应立即停止。第二天明显加重也是强度过大的信号，需要降低训练量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么练了很久还是下不去？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">常见原因有三：热身不足导致肌肉紧张；骨盆位置不正，力量没有用对；训练频率不稳定。可以先录音或拍照，看自己是否塌腰、耸肩、膝盖内扣，再针对性调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要辅助工具吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">瑜伽砖、弹力带和泡沫轴都很实用。瑜伽砖用来垫高手掌或增加支撑，弹力带帮助胸椎和髋部打开，泡沫轴用于训练后的放松。工具是为了让动作更安全，不必追求装备齐全。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div class="kicker">JOIN THE LOG</div>
+        <h2>订阅练功周记</h2>
+        <p>每周一封，包含本周拉伸安排、动作细节提醒和练功日志更新，用文字陪你把 c一个一字马舞蹈生的感觉 记录下来。</p>
+        <form id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="填写你的邮箱地址" required>
+          <button class="btn btn-accent" type="submit">订阅周记</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>c一个一字马舞蹈生的感觉</h3>
+        <p style="font-size:.9rem">记录柔韧训练的每一天。从靠墙竖叉到横叉稳定，从热身清单到伤病恢复，把一线舞蹈生的练功体验整理成可以反复翻阅的日常。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">练功日常</a></li>
+          <li><a href="#method">拉伸方法</a></li>
+          <li><a href="#log">练功日志</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>一字马训练</li>
+          <li>舞蹈生柔韧</li>
+          <li>练功房日常</li>
+          <li>拉伸热身</li>
+          <li>伤痛管理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 c一个一字马舞蹈生的感觉 · 柔韧训练记录</span>
+      <span>内容仅供训练参考，请结合自身情况练习</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "c一个一字马舞蹈生的感觉",
+  "alternateName": "一字马舞蹈生练功日志",
+  "url": "https://example.com/",
+  "description": "c一个一字马舞蹈生的感觉，记录舞蹈生每日柔韧训练、练功房故事与一个字马动作细节，分享拉伸方法、伤痛管理与坚持心得。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "c一个一字马舞蹈生的感觉"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 日志筛选 */
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryList .entry'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput = document.getElementById('logSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(entry){
+      var tags = entry.getAttribute('data-tags') || '';
+      var text = (entry.getAttribute('data-title') || '') + ' ' + entry.textContent;
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      entry.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 篇日志。';
+    filterNote.style.display = visible === 0 ? 'none' : '';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选日志');
+  });
+
+  /* 点赞、收藏、展开、复制 */
+  document.getElementById('entryList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var liked = btn.classList.toggle('is-liked');
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      b.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '⭐ 已收藏' : '🔖 收藏';
+      showToast(saved ? '已收藏这篇练功日志' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('toggle-body')){
+      var body = btn.closest('.entry').querySelector('.entry-body');
+      var open = body.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起全文' : '阅读全文';
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#c0392b';
+      return;
+    }
+    subMsg.style.color = '';
+    subMsg.textContent = '订阅成功，下一期练功周记将发送到 ' + v;
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('is-active', href === '#' + activeId);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 卡片悬停动效（触屏轻反馈） */
+  document.querySelectorAll('.card, .entry').forEach(function(card){
+    card.addEventListener('touchstart', function(){
+      card.style.transform = 'translateY(-3px)';
+    }, {passive:true});
+    card.addEventListener('touchend', function(){
+      card.style.transform = '';
+    }, {passive:true});
+  });
+})();
+</script>
+
+</body>
+</html>
